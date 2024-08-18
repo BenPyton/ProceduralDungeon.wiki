@@ -1,10 +1,6 @@
-You can use geometry brushes to design your levels, but be aware that geometry brushes will break some features of the plugins.
+# The wiki has been moved!
 
-The first thing you should know is that geometry brushes can't have their visibility toggled, and thus they could not be hidden by the [[Occlusion Culling]] system of the plugin.
+The wiki is now hosted on a new website with more features added to markdown.\
+This page is kept to redirect old links to the new wiki.
 
-The second thing is, for an obscure reason to me, the navmesh will not be generated correctly when the dungeon is generated, and so the AI agents will not properly works in your dungeon.
-
-So, as long as you are just designing you rooms, you can use geometry brushes.\
-However, if you want to use those rooms in your generated dungeon, you should convert them in static meshes first (see the gif below) in order to have all the functionalities of the plugin to work properly.
-
-![](Images/ConvertGeomBrushToStaticMesh.gif)
+To access the corresponding page in the new wiki, follow [this link](https://benpyton.github.io/ProceduralDungeon/guides/Geometry-Brushes).

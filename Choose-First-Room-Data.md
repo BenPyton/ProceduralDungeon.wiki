@@ -1,10 +1,6 @@
-This function define the root of the dungeon generation.
+# The wiki has been moved!
 
-In output, you have to pass a non-null RoomData.
+The wiki is now hosted on a new website with more features added to markdown.\
+This page is kept to redirect old links to the new wiki.
 
-Here an example where we set always the same room as the first room dungeon:\
-[[Images/ChooseFirstRoomData.jpg]]
-
-
-### **Next Step**
-The next step after the first room choice is [[the choice of the other rooms|Choose Next Room Data]].
+To access the corresponding page in the new wiki, follow [this link](https://benpyton.github.io/ProceduralDungeon/guides/Choose-First-Room-Data).

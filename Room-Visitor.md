@@ -1,13 +1,6 @@
-The `Room Visitor` interface is useful to add behaviors to your actors or components when they enters or exit a room.
+# The wiki has been moved!
 
-You can use this interface to keep track of the rooms the actor is in to be able to call functions on them, change some [[Room Custom Data|Room Custom Data]] variables, display various details on player's HUD, etc.
+The wiki is now hosted on a new website with more features added to markdown.\
+This page is kept to redirect old links to the new wiki.
 
-For example, the [[Room Visibility Component|Occlusion Culling]] (used to show/hide an actor with the rooms it is in) is implementing the `Room Visitor` interface to bind/unbind to the room's visibility event dispatcher when the actor enters or exits any room, and thus can change its visibility according to the room visibility state.
-
-# How to use it
-
-Just add the interface like any other interface in Blueprint or C++, and implement its functions.
-
-For example, this is a simple implementation in Blueprint to keep a reference of the rooms an actor is in (stored in an array called `Cached Room Array`).
-
-![](Images/RoomVisitor.png)
+To access the corresponding page in the new wiki, follow [this link](https://benpyton.github.io/ProceduralDungeon/guides/Room-Visitor).

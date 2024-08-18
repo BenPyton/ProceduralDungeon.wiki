@@ -1,11 +1,6 @@
-This function determine if the dungeon correspond to your needs.\
-Check all you want here and return true if the dungeon meets all your requirments.\
-If you return false, the generator erases all and begin a new generation.
+# The wiki has been moved!
 
-In output, you have to return true to validate the dungeon, or false to regenerate.
+The wiki is now hosted on a new website with more features added to markdown.\
+This page is kept to redirect old links to the new wiki.
 
-Here an example where we check if the dungeon has an exit:\
-[[Images/IsValidDungeon.jpg]]
-
-### **Next Step**
-The next step validating the generation is to [[choose the doors between the rooms|Choose Door]].
+To access the corresponding page in the new wiki, follow [this link](https://benpyton.github.io/ProceduralDungeon/guides/Is-Valid-Dungeon).
